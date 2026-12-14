@@ -9,7 +9,7 @@ useHead({
 
 useReveal()
 
-const filterFocus = ref<'core' | 'all'>('all')
+const filterFocus = ref<'core' | 'all'>('core')
 
 const comparisonRows = [
   {
@@ -73,11 +73,11 @@ const visibleRows = computed(() => {
                 Đối chiếu trực tiếp cách Nuxt.js mở rộng Vue.js trong cơ chế kết xuất, định tuyến tự động qua Pages và quản lý trạng thái ứng dụng.
               </p>
               <div class="d-flex flex-wrap align-items-center gap-4">
-                <NuxtLink class="taste-btn" to="/">
-                  Trở về trang chính
+                <NuxtLink class="taste-link" to="/">
+                  ← Trở về trang chính
                 </NuxtLink>
-                <NuxtLink class="taste-link" to="/benefits">
-                  Xem lợi ích Nuxt.js
+                <NuxtLink class="taste-btn" to="/benefits">
+                  Tiếp theo: Lợi ích Nuxt.js →
                 </NuxtLink>
               </div>
             </div>
@@ -89,7 +89,7 @@ const visibleRows = computed(() => {
     <!-- Bootstrap Responsive Table inside White Field -->
     <section class="band-light" aria-labelledby="table-heading">
       <div class="taste-wrap">
-        <div class="container-fluid px-0">
+        <div class="container px-0">
           <div class="row g-4 align-items-center mb-4">
             <div class="col-12 col-md-7" data-reveal>
               <h2 id="table-heading" class="section-title">
@@ -102,18 +102,18 @@ const visibleRows = computed(() => {
                   <button
                     type="button"
                     class="ui-tab"
-                    :class="{ 'is-active': filterFocus === 'all' }"
-                    @click="filterFocus = 'all'"
-                  >
-                    Đầy đủ (5)
-                  </button>
-                  <button
-                    type="button"
-                    class="ui-tab"
                     :class="{ 'is-active': filterFocus === 'core' }"
                     @click="filterFocus = 'core'"
                   >
                     Chuẩn đề bài (3)
+                  </button>
+                  <button
+                    type="button"
+                    class="ui-tab"
+                    :class="{ 'is-active': filterFocus === 'all' }"
+                    @click="filterFocus = 'all'"
+                  >
+                    Mở rộng (5)
                   </button>
                 </div>
               </div>
@@ -240,11 +240,11 @@ const visibleRows = computed(() => {
               </div>
 
               <div class="d-flex flex-wrap align-items-center gap-4 pt-2" data-reveal>
-                <NuxtLink class="taste-btn" to="/">
-                  Trở về trang chính
+                <NuxtLink class="taste-link" to="/">
+                  ← Trở về trang chính
                 </NuxtLink>
-                <NuxtLink class="taste-link" to="/benefits">
-                  Xem lợi ích của Nuxt.js
+                <NuxtLink class="taste-btn" to="/benefits">
+                  Tiếp theo: Lợi ích Nuxt.js →
                 </NuxtLink>
               </div>
             </div>

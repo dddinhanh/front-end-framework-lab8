@@ -1,5 +1,12 @@
 <script setup lang="ts">
-import { ref, onMounted, onBeforeUnmount } from 'vue'
+import { computed, ref, onMounted, onBeforeUnmount } from 'vue'
+import { useRoute } from '#app'
+
+const route = useRoute()
+const isBai1Active = computed(() => route.path === '/' && route.hash !== '#bai-4')
+const isAboutActive = computed(() => route.path === '/about')
+const isBenefitsActive = computed(() => route.path === '/benefits')
+const isBai4Active = computed(() => route.path === '/' && route.hash === '#bai-4')
 
 const headerRef = ref<HTMLElement | null>(null)
 const innerRef = ref<HTMLElement | null>(null)
@@ -98,22 +105,43 @@ onBeforeUnmount(() => {
 
         <ul id="site-menu" ref="menuRef" class="site-menu" :popover="isWide ? undefined : 'auto'">
           <li>
-            <NuxtLink class="nav-link-item" to="/" @click="closeMenuIfCollapsed">
+            <NuxtLink
+              class="nav-link-item"
+              :class="{ 'is-current': isBai1Active }"
+              :aria-current="isBai1Active ? 'page' : undefined"
+              to="/"
+              @click="closeMenuIfCollapsed"
+            >
               Bài 1: Trang chủ
             </NuxtLink>
           </li>
           <li>
-            <NuxtLink class="nav-link-item" to="/about" @click="closeMenuIfCollapsed">
+            <NuxtLink
+              class="nav-link-item"
+              :class="{ 'is-current': isAboutActive }"
+              to="/about"
+              @click="closeMenuIfCollapsed"
+            >
               Bài 2: So sánh
             </NuxtLink>
           </li>
           <li>
-            <NuxtLink class="nav-link-item" to="/benefits" @click="closeMenuIfCollapsed">
+            <NuxtLink
+              class="nav-link-item"
+              :class="{ 'is-current': isBenefitsActive }"
+              to="/benefits"
+              @click="closeMenuIfCollapsed"
+            >
               Bài 2: Lợi ích
             </NuxtLink>
           </li>
           <li>
-            <NuxtLink class="taste-btn" to="/#bai-4" @click="closeMenuIfCollapsed">
+            <NuxtLink
+              class="taste-btn"
+              :aria-current="isBai4Active ? 'location' : undefined"
+              to="/#bai-4"
+              @click="closeMenuIfCollapsed"
+            >
               Bài 4: GitHub &amp; Netlify
             </NuxtLink>
           </li>

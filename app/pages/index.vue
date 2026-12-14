@@ -92,7 +92,7 @@ async function copyCommands() {
 <template>
   <div>
     <!-- Hero: Two-tone vertical split ("Control that reads the page") -->
-    <section class="hero-split" aria-labelledby="hero-heading">
+    <section id="bai-1" class="hero-split" aria-labelledby="hero-heading">
       <div class="hero-left">
         <h1 id="hero-heading" class="hero-title lines">
           <span class="line"><span data-line style="--i: 0">Giới thiệu</span></span>
@@ -112,10 +112,10 @@ async function copyCommands() {
 
         <div class="d-flex flex-wrap align-items-center gap-4" data-load style="--d: 460ms">
           <NuxtLink class="taste-btn" to="/about">
-            Bài 2: So sánh Nuxt.js và Vue.js
+            Tiếp theo: Bài 2 (about.vue) →
           </NuxtLink>
           <NuxtLink class="taste-link" to="/#bai-4">
-            Bài 4: Đẩy GitHub &amp; Netlify
+            Đi tới Bài 4: Đẩy GitHub &amp; Netlify
           </NuxtLink>
         </div>
       </div>
@@ -128,7 +128,7 @@ async function copyCommands() {
     <!-- Section 1: Lead line over four columns (intro — Đầy đủ các bài theo đề) -->
     <section class="band-dark" aria-label="Tổng hợp đầy đủ các bài Lab 8">
       <div class="taste-wrap">
-        <div class="container-fluid px-0">
+        <div class="container px-0">
           <p class="lead-copy mb-5" style="max-width: 56ch;" data-reveal>
             Toàn bộ bài thực hành Nuxt.js gồm đầy đủ Bài 1 (cài đặt và trang chủ), Bài 2 (cấu hình định tuyến với Bootstrap qua hai trang about.vue và benefits.vue) và Bài 4 (GitHub, Netlify và biến môi trường).
           </p>
@@ -139,6 +139,7 @@ async function copyCommands() {
                 <strong style="color: var(--ink);">Bài 1: Cài đặt Nuxt.js.</strong>
                 <span style="color: var(--muted);"> Khởi tạo dự án Nuxt, nhúng component NuxtPage trong app.vue và xây dựng trang chính index.vue giới thiệu tổng quan về SSR và SPA.</span>
               </p>
+              <NuxtLink class="taste-link mt-2" to="/#structure-heading">Xem cấu trúc Bài 1</NuxtLink>
             </div>
             <div class="col-12 col-sm-6 col-lg-3" data-reveal>
               <p>
@@ -346,6 +347,15 @@ async function copyCommands() {
                 <li>Trên Netlify, chọn Import an existing project, liên kết kho GitHub với Build command <code>npm run generate</code> và Publish directory <code>.output/public</code>.</li>
                 <li>Vào mục Environment variables trên Netlify để thiết lập <code>NUXT_PUBLIC_APP_NAME</code> và <code>NUXT_PUBLIC_DEPLOY_PLATFORM</code> theo tệp <code>.env.example</code>.</li>
               </ol>
+
+              <div class="mt-4 d-flex flex-wrap align-items-center gap-4">
+                <NuxtLink class="taste-link" to="/benefits">
+                  ← Bài trước: Bài 2 (benefits.vue)
+                </NuxtLink>
+                <NuxtLink class="taste-btn" to="/#bai-1">
+                  Về lại Bài 1: Trang chủ
+                </NuxtLink>
+              </div>
             </div>
 
             <div class="col-12 col-lg-5" data-reveal>

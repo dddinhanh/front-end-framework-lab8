@@ -60,11 +60,14 @@ const currentBenefit = computed(() => benefitsList[selectedIndex.value] ?? benef
                 Năm giá trị cốt lõi giúp Nuxt.js trở thành lựa chọn tiêu chuẩn cho ứng dụng Vue.js cần hiệu năng, SEO và triển khai nhanh lên Netlify.
               </p>
               <div class="d-flex flex-wrap align-items-center gap-4">
-                <NuxtLink class="taste-btn" to="/">
+                <NuxtLink class="taste-link" to="/">
                   Trở về trang chính
                 </NuxtLink>
                 <NuxtLink class="taste-link" to="/about">
-                  Xem so sánh với Vue.js
+                  ← Xem so sánh với Vue.js
+                </NuxtLink>
+                <NuxtLink class="taste-btn" to="/#bai-4">
+                  Tiếp theo: Bài 4 (Deploy) →
                 </NuxtLink>
               </div>
             </div>
@@ -83,7 +86,7 @@ const currentBenefit = computed(() => benefitsList[selectedIndex.value] ?? benef
                 Năm điểm mạnh cốt lõi
               </h2>
 
-              <ul class="d-flex flex-column gap-3 ps-3 m-0">
+              <ul class="list-unstyled d-flex flex-column gap-3 m-0 p-0">
                 <li
                   v-for="(item, idx) in benefitsList"
                   :key="item.text"
@@ -95,7 +98,9 @@ const currentBenefit = computed(() => benefitsList[selectedIndex.value] ?? benef
                   }"
                 >
                   <div class="d-flex flex-wrap justify-content-between align-items-start gap-2">
-                    <span class="fw-semibold">{{ item.text }}</span>
+                    <span class="fw-semibold">
+                      <span style="color: var(--accent); margin-right: 0.5rem;">0{{ idx + 1 }}.</span>{{ item.text }}
+                    </span>
                     <button
                       type="button"
                       class="taste-link border-0 bg-transparent p-0"
@@ -112,11 +117,14 @@ const currentBenefit = computed(() => benefitsList[selectedIndex.value] ?? benef
               </ul>
 
               <div class="mt-5 d-flex flex-wrap align-items-center gap-4" data-reveal>
-                <NuxtLink class="taste-btn" to="/">
+                <NuxtLink class="taste-link" to="/">
                   Trở về trang chính
                 </NuxtLink>
                 <NuxtLink class="taste-link" to="/about">
                   Xem so sánh với Vue.js
+                </NuxtLink>
+                <NuxtLink class="taste-btn" to="/#bai-4">
+                  Tiếp theo: Bài 4 (Deploy) →
                 </NuxtLink>
               </div>
             </div>
@@ -152,7 +160,7 @@ const currentBenefit = computed(() => benefitsList[selectedIndex.value] ?? benef
     <!-- White field: Real-world SSR & Static Deploy Readiness -->
     <section class="band-light" aria-labelledby="seo-readiness-heading">
       <div class="taste-wrap">
-        <div class="container-fluid px-0">
+        <div class="container px-0">
           <div class="row g-5 align-items-center">
             <div class="col-12 col-lg-6">
               <figure class="arch-frame shutter" data-reveal>

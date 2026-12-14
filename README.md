@@ -8,7 +8,7 @@ Dự án thực hành **Lab 8** môn **Front End Framework (WEB2072)** xây dự
 - `app/pages/index.vue` — **Bài 1**: Trang chủ giới thiệu Nuxt.js (SSR & SPA), kèm bộ kiểm tra tuyến đường tương tác trực tiếp (`RouteInspector`) và trình tạo lệnh Git/Netlify.
 - `app/pages/about.vue` — **Bài 2**: Trang `/about` so sánh Nuxt.js và Vue.js (Rendering, Routing, Quản lý trạng thái, SEO, Deploy Netlify) dùng bảng Bootstrap đáp ứng đa màn hình.
 - `app/pages/benefits.vue` — **Bài 2**: Trang `/benefits` liệt kê 5 lợi ích cốt lõi của Nuxt.js kèm minh họa cấu hình tương ứng.
-- `netlify.toml` — **Bài 4**: Cấu hình build tĩnh tự động cho Netlify (`npm run generate` → `.output/public`).
+- `netlify.toml` — **Bài 4**: Cấu hình build tĩnh tự động cho Netlify (`npm run generate` → `dist`).
 
 ## Hướng dẫn chạy local
 
@@ -39,4 +39,4 @@ git push -u origin main
 
 Sau khi push lên GitHub, đăng nhập **Netlify** → **Add new site** → **Import an existing project** → chọn kho GitHub vừa tạo. Netlify sẽ tự đọc tệp `netlify.toml` với:
 - **Build command:** `npm run generate`
-- **Publish directory:** `.output/public`
+- **Publish directory:** `dist`

@@ -2,6 +2,11 @@
 
 Dự án thực hành **Lab 8** môn **Front End Framework (WEB2072)** xây dựng bằng **Nuxt 4**, **Vue 3**, **Bootstrap 5** và thiết kế theo chuẩn `design-taste-frontend` (bảng màu Plum-black & Pink, font `Bricolage Grotesque`).
 
+## Liên kết triển khai & Mã nguồn
+
+- **Live Demo (Netlify):** https://front-end-framework-lab8.netlify.app/
+- **GitHub Repository:** https://github.com/dddinhanh/front-end-framework-lab8
+
 ## Cấu trúc bài làm
 
 - `app/app.vue` — Thành phần gốc nhúng `<NuxtPage />`, `<NuxtRouteAnnouncer />`, thanh điều hướng `<SiteHeader />` và `<SiteFooter />`.

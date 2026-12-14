@@ -49,7 +49,7 @@ const projectNodes = [
     key: 'netlify',
     path: 'netlify.toml',
     noteTitle: 'Triển khai Netlify',
-    noteBody: 'Chỉ định lệnh npm run generate và thư mục phát hành .output/public.'
+    noteBody: 'Chỉ định lệnh npm run generate và thư mục phát hành dist.'
   }
 ]
 
@@ -344,7 +344,7 @@ async function copyCommands() {
 
               <ol class="mt-4 d-flex flex-column gap-2 ps-3" style="color: var(--ink);">
                 <li>Tạo kho lưu trữ mới trên GitHub và đẩy mã nguồn dự án Nuxt.js bằng các lệnh Git bên phải.</li>
-                <li>Trên Netlify, chọn Import an existing project, liên kết kho GitHub với Build command <code>npm run generate</code> và Publish directory <code>.output/public</code>.</li>
+                <li>Trên Netlify, chọn Import an existing project, liên kết kho GitHub với Build command <code>npm run generate</code> và Publish directory <code>dist</code>.</li>
                 <li>Vào mục Environment variables trên Netlify để thiết lập <code>NUXT_PUBLIC_APP_NAME</code> và <code>NUXT_PUBLIC_DEPLOY_PLATFORM</code> theo tệp <code>.env.example</code>.</li>
               </ol>
 
@@ -375,7 +375,7 @@ async function copyCommands() {
                   <div class="ui-cell">
                     <div class="ui-label">Publish Directory</div>
                     <div class="ui-val" style="font-size: var(--step-small);">
-                      <code>.output/public</code>
+                      <code>dist</code>
                     </div>
                   </div>
                   <div class="ui-cell">

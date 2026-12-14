@@ -13,4 +13,4 @@ node_modules
 # OS & editor
 .DS_Store
 .taste-skill
-assets
+/assets

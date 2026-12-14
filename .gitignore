@@ -1,0 +1,16 @@
+# Nuxt dev/build outputs
+.nuxt
+.output
+dist
+node_modules
+
+# Logs & env
+*.log
+.env
+.env.*
+!.env.example
+
+# OS & editor
+.DS_Store
+.taste-skill
+assets
